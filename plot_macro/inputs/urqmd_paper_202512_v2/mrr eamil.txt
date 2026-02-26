@@ -1,0 +1,68 @@
+Hello Wendi
+
+This looks very nice. However, it seems like you are following the first version of the figure list I sent out. Here is an updated version shared later on: 
+========================
+So, here is an updated list of figures with more details. Comments are welcome. 
+
+Figure 1 (2x2 two panels): pi/k/p yields vs. rapidity in Ru+Ru collisions with UrQMD.
+- positive and negative charges separately on each panel
+- use 0-20% and 60-80% centrality
+- use 200 and 19.6 GeV
+
+Figure 2: net-charge difference between Ru+Ru and Zr+Zr (dQ) within |y| < 0.5 vs. centrality at 200 GeV with UrQMD
+
+Figure 3 (2 panels): dQ vs. rapidity at 200 and 19.6 GeV with UrQMD. In each panel, show 0-20% and 60-80% centralities. 
+
+Figure 4 (2 panels): dQ within |y| < 0.5 vs. dy=y_beam-y for extracting the slope for 0-20% and 60-80% centralities with UrQMD. In each panel, show Q vs. dy for Ru+Ru and Zr+Zr separately for comparison
+
+Figure 5 (3 panels): dQ slope vs. centrality for UrQMD, PYTHIA with and without B-J (one panel for each model). In each panel, show Q slopes for Ru+Ru and Zr+Zr separately for comparison
+
+Figure 6 (2x2 panels): compare dQ and B vs. centrality between UrQMD, PYTHIA with and without B-J. Show dQ and B comparisons separately, and show 200 GeV and 19.6 GeV separately. 
+
+Figure 7: compare dQ and B slopes (current Fig. 4)
+==========================
+
+Could you prepare UrQMD data points accordingly? It will be good if you can save these histograms, not UrQMD simulation files, in a root file and share with us. The root file should be small enough to be attached to an email.  
+
+Niseem: could you prepare PYTHIA8 data points as well? Then either you or I can take all the data points and make the figures with a unified style. 
+
+Thanks. 
+
+Best
+Rongrong
+
+
+
+
+你好,邓文迪
+
+这个看起来很漂亮。然而，你似乎是在遵循我发出的第一个版本的数字清单。以下是后来分享的更新版本：
+========================
+所以，这里有一个更新的数据列表，有更多的细节。欢迎评论。
+
+图1 （2x2两个面板）：Ru+Ru与UrQMD碰撞的pi/k/p产率与速度的关系。
+-正电荷和负电荷分别在每个面板上
+-使用0-20%和60-80%的中心性
+-使用200和19.6 GeV
+
+图2：使用UrQMD，在200gev时，|y| < 0.5范围内Ru+Ru和Zr+Zr的净电荷差（dQ）与中心的关系
+
+图3（2个面板）：dQ与UrQMD在200和19.6 GeV下的速度。在每个面板中，显示0-20%和60-80%的中心性。
+
+图4（2个面板）：使用UrQMD提取0-20%和60-80%中心性的斜率，dQ在|y| < 0.5 vs. dy=y_beam-y内。在每个面板中，分别显示Ru+Ru和Zr+Zr的Q与dy，以进行比较
+
+图5（3个面板）：有或没有B-J的UrQMD， PYTHIA的dQ斜率与中心性（每个模型一个面板）。在每个面板中，分别显示Ru+Ru和Zr+Zr的Q斜率，以便比较
+
+图6 （2x2面板）：比较dQ和B与有和没有B- j的UrQMD， PYTHIA的中心性。分别显示dQ和B比较，分别显示200gev和19.6 GeV。
+
+图7:dQ和B斜率比较（当前图4）
+==========================
+
+您是否可以相应地准备UrQMD数据点？如果您能将这些直方图（而不是UrQMD仿真文件）保存在根文件中并与我们共享，那就太好了。根文件应该足够小，可以附加到电子邮件中。
+
+Niseem：你能准备好PYTHIA8的数据点吗？然后你或者我可以把所有的数据点做成一个统一的样式。
+
+谢谢。
+
+最好的
+Rongrong

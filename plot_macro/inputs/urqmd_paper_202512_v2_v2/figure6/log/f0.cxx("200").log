@@ -1,0 +1,72 @@
+nohup: ignoring input
+   ------------------------------------------------------------------
+  | Welcome to ROOT 6.30/06                        https://root.cern |
+  | (c) 1995-2024, The ROOT Team; conception: R. Brun, F. Rademakers |
+  | Built for linuxx8664gcc on Apr 03 2024, 10:42:17                 |
+  | From tags/v6.30.06-0-g4f4e716372@v6.30.06-0-g4f4e716372          |
+  | With c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0                   |
+  | Try '.help'/'.?', '.demo', '.license', '.credits', '.quit'/'.q'  |
+   ------------------------------------------------------------------
+
+
+Processing f0.cxx("200")...
+In file included from input_line_8:1:
+/mnt/z/main/urqmd_paper_202512_v2/figure6/f0.cxx:27:31: warning: ISO C++11 does not allow conversion from string literal to 'char *' [-Wwritable-strings]
+void create_rootfile(char*ecm="200"){
+                              ^
+/mnt/z/main/urqmd_paper_202512_v2/figure6/f0.cxx:154:18: warning: ISO C++11 does not allow conversion from string literal to 'char *' [-Wwritable-strings]
+void f0(char*ecm="200"){
+                 ^
+input_line_9:2:5: warning: ISO C++11 does not allow conversion from string literal to 'char *' [-Wwritable-strings]
+ f0("200") /* .x tries to invoke function `f0` */
+    ^
+~~~~~~~~~~~0/7
+q_44=4.280272+-0.006318
+b_44=8.395475+-0.002042
+q_40=3.810063+-0.006320
+b_40=8.394488+-0.002042
+dq=0.470209+-0.008937
+b=8.394982+-0.001444
+~~~~~~~~~~~1/7
+q_44=2.751799+-0.005359
+b_44=5.304596+-0.001754
+q_40=2.436859+-0.005360
+b_40=5.304051+-0.001754
+dq=0.314940+-0.007579
+b=5.304323+-0.001240
+~~~~~~~~~~~2/7
+q_44=1.770077+-0.004319
+b_44=3.338884+-0.001432
+q_40=1.574341+-0.004317
+b_40=3.337166+-0.001431
+dq=0.195736+-0.006107
+b=3.338025+-0.001012
+~~~~~~~~~~~3/7
+q_44=1.092761+-0.003523
+b_44=2.015876+-0.001184
+q_40=0.967784+-0.003523
+b_40=2.012198+-0.001184
+dq=0.124976+-0.004982
+b=2.014037+-0.000837
+~~~~~~~~~~~4/7
+q_44=0.526080+-0.001855
+b_44=0.925450+-0.000636
+q_40=0.463539+-0.001854
+b_40=0.925486+-0.000636
+dq=0.062541+-0.002623
+b=0.925468+-0.000450
+~~~~~~~~~~~5/7
+q_44=0.163773+-0.001072
+b_44=0.267380+-0.000379
+q_40=0.143977+-0.001072
+b_40=0.267647+-0.000379
+dq=0.019796+-0.001516
+b=0.267514+-0.000268
+~~~~~~~~~~~6/7
+q_44=0.049427+-0.000663
+b_44=0.072361+-0.000240
+q_40=0.042762+-0.000663
+b_40=0.072659+-0.000240
+dq=0.006665+-0.000937
+b=0.072510+-0.000170
+filename=figure6_rootfile/isobar, dq and b vs. centrality, sqrt_s_NN=200GeV, rapidity=(-0.500000,0.500000).root
